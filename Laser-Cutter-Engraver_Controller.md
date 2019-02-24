@@ -1,6 +1,6 @@
 # Controller
 
-![Controllerbox](https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/components/Steuerungsbox.jpg)
+<img src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/components/Steuerungsbox.jpg" width="500" />
 
 ## Komponenten
 * Arduino
@@ -9,6 +9,33 @@
 
 ## Steckerbelegungen
 Die Bezeichnungen der Pins erfolgt gemäß der Nummerierung auf den Steckern (Blick von vorne auf den Stecker):
-![Stecker-8polig](https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/components/Stecker-8polig.jpg)
-![Stecker-4polig](https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/components/Stecker-4polig.jpg)
+<img src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/components/Stecker-8polig.jpg" width="400" />
 
+<img src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/components/Stecker-4polig.jpg" width="400" />
+
+### Steckverbindung 1
+| Kontakt | Endschalter     | Aderfarbe    |
+| :-----: | --------------: | ------------ |
+| 1       | vorne links     | weiss        |
+| 2       | vorne links     | rot          |
+| 3       | vorne rechts    | grau         |
+| 4       | hinten links    | grau         |
+| 5       | hinten links    | gelb         |
+| 6       | hinten rechts   | gelb         |
+| 7       | hinten rechts   | grau         |
+| 8       | vorne rechts    | gelb         |
+
+### Steckverbindung 2 
+Linker Schrittmotor und Endschalter
+
+| Kontakt | Funktion     | Aderfarbe Anschlusskabel | Aderfarbe Motorkabel |
+| :-----: | -----------: | ------------------------ | -------------------- |
+| 1       | Endschalter  | gelb                     | -                    |
+| 2       | Endschalter  | rosa                     | -                    |
+| 3       | Motor        | weiss                    | grün                 |
+| 4       | Motor        | braun                    | blau                 |
+| 5       | Motor        | grau                     | violett              |
+| 6       | Motor        | grün                     | schwarz              |
+
+### Steckverbindung 3
+Wie 2, aber rechter Schrittmotor und Endschalter
