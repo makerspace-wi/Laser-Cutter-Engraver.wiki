@@ -8,7 +8,7 @@
 * Schrittmotor-Treiber
 
 ## Steckerbelegungen
-Die Bezeichnungen der Pins erfolgt gemäß der Nummerierung auf den Buchsen (Blick von vorne auf die Buchse):
+Die Bezeichnungen der Pins erfolgt gemäß der Nummerierung auf den Buchsen (Blick von vorne auf die Buchse):  
 <img src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/components/Stecker-8polig.jpg" width="400" />
 
 <img src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/components/Stecker-4polig.jpg" width="400" />
