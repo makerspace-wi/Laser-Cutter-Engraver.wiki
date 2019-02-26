@@ -8,7 +8,7 @@
 * Schrittmotor-Treiber
 
 ## Steckerbelegungen
-Die Bezeichnungen der Pins erfolgt gemäß der Nummerierung auf den Steckern (Blick von vorne auf den Stecker):
+Die Bezeichnungen der Pins erfolgt gemäß der Nummerierung auf den Buchsen (Blick von vorne auf die Buchse):
 <img src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/components/Stecker-8polig.jpg" width="400" />
 
 <img src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/components/Stecker-4polig.jpg" width="400" />
@@ -39,3 +39,42 @@ Linker Schrittmotor und Endschalter
 
 ### Steckverbindung 3
 Wie 2, aber rechter Schrittmotor und Endschalter
+
+### Steckverbindung 4
+Schrittmotor für die X-Achse, sitzt bei dem Laser
+Anschlusskabel mit weißem Mantel
+
+| Kontakt | Aderfarbe Anschlusskabel | Aderfarbe Motorkabel |
+| :-----: | ------------------------ | -------------------- |
+| 1       | schwarz                  | violett              |
+| 2       | braun                    | blau                 |
+| 3       | grün/gelb                | grün                 |
+| 4       | grau                     | schwarz              |
+
+### Steckverbindung 5
+Laser
+Anschlusskabel mit grauem Mantel
+Adern sind schwarz isoliert mit einzelner, aufgedruckter Nummerierung
+In der Nähe des Lasers ist die Kabelverbindung durch eine 4polige Steckverbindung auftrennbar
+
+| Kontakt | Adernnummer/farbe  | Aderfarbe Laser | Funktion       | Kontakt der Zwischenverbindung | 
+| :-----: | ------------------ | --------------- | -------------- |------------------------------- |
+| 1       | sw 2               | schwarz         | Masse          | 2                              |
+| 2       | sw 1               | -               |                | -                              |
+| 3       | -                  | -               |                | -                              |
+| 4       | sw 6               | -               |                | -                              |
+| 5       | sw 5               | -               |                | -                              |
+| 6       | sw 4               | rot             | Versorgunsgsp. | 4                              |
+| 7       | sw 3               | gelb            | Steuersignal   | 3                              |
+| 8       | grün/gelb          | -               |                | -                              |
+
+### Steckverbindung PWR
+Stromversorgung
+
+| Kontakt | Funktion   | 
+| :-----: | -----------|
+| 1       | Minus      |
+| 2       | Plus 12 V= |
+| 3       | -          |
+| 4       | -          |
+
