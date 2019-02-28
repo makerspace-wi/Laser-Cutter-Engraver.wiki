@@ -1,5 +1,6 @@
 # Komponenten des Laser-Cutter/Engravers
 
-### [Controller](Controller)
-### [Lasersteuerung](Lasersteuerung)
-### [Stromversorgung](Stromversorgung)
+### [Controller]
+### [Lasersteuerung]
+### [Stromversorgung]
+### [Antriebe]
