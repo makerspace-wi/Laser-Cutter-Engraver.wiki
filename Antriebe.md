@@ -1,4 +1,4 @@
-Die X- und Y-Achsen werden durch Schrittmotoren bewegt.
+Die X- und Y-Achsen werden durch insgesamt 3 Schrittmotoren bewegt.
 
 Typ: 17HM15-0904S  
 Bauart: Nema 17  
