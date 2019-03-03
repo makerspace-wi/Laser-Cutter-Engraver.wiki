@@ -6,3 +6,4 @@
 ### [Lasersteuerung](Lasersteuerung)
 ### [Stromversorgung](Stromversorgung)
 ### [Antriebe](Antriebe)
+### [Alternative Komponenten](Alternative-Komponenten)
