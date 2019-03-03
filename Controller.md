@@ -8,6 +8,8 @@
 * Schrittmotor-Treiber
 
 ## Steckerbelegungen
+Typ der Steckverbindungen: Aviation GX16 Buchsen und Einbaustecker  
+
 Die Bezeichnungen der Pins erfolgt gemäß der Nummerierung auf den Buchsen (Blick von vorne auf die Buchse):  
 <img src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/components/Stecker-8polig.jpg" width="400" />
 
