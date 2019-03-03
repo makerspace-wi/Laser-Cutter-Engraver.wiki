@@ -10,4 +10,4 @@ Alternative zu Arduino+CNS-Schield
 | :-------------: | ------------------: | ---------: |
 | K40 Pwr         | JST VH              | RM 3.96    |
 | X/Y/Z-MIN/MAX   | PSK 254/3W          | RM 2.54    |
-| K40 PWM         |  ?                  | RM 2.5(4)  |
+| K40 PWM         | JST XH              | RM 2.5     |
