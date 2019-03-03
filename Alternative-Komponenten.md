@@ -1,6 +1,6 @@
 # Cohesion 3D Mini
 
-Alternative zu Arduino+CNS-Schield
+Alternative zu Arduino+CNC-Shield
 
 <img src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/components/Cohesion3DMini.jpg" width="800" />
 
