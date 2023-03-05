@@ -10,3 +10,5 @@
 * die Nutzung des Laser Engravers ist nur nach Einweisung und Freischaltung des Mitglieds möglich. Dazu bitte den roten RFID-Chip vor dem Lesegerät bewegen, bis die Aktivierung bestätigt wird. Bitte auf das Display achten, es könnte hilfreiche Hinweise liefern
 [Bild einfügen]()
 * nach erfolgreicher Aktivierung schaltet das Netzteil ein und man hört den Air-Assist Kompressor laufen
+* PC & Monitor einschalten und warten, bis das Betriebssystem geladen ist.
+* Doppelklick auf das lightBURN Logo startet die lightBurn Software
