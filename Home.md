@@ -11,4 +11,5 @@
 [Bild einfügen]()
 * nach erfolgreicher Aktivierung schaltet das Netzteil ein und man hört den Air-Assist Kompressor laufen
 * PC & Monitor einschalten und warten, bis das Betriebssystem geladen ist.
-* Doppelklick auf das lightBURN Logo startet die lightBurn Software
+* Doppelklick auf das LightBURN Logo startet die LightBurn Software     <img width="50" src="https://user-images.githubusercontent.com/42463588/222962750-46821937-35c6-4d0f-9f57-600455c39d62.png">
+* Im Normalfall findet LightBurn den eingerichteten Laser Engraver unter **Device: COM8 MSK D32** und sendet den `Homing Befehl` an das angeschlossene Gerät.
