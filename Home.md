@@ -3,7 +3,7 @@
 ## Bedienung
 
 ### Einschaltreihenfolge
-Es ist darauf zu achten, dass der Laser Engraver immer nur bei geschlossenem Deckel eingeschaltet wird!<br><br>
+#### Es ist darauf zu achten, dass der Laser Engraver immer nur bei geschlossenem Deckel eingeschaltet wird!<br><br>
 <img witdh="100" src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/pictures/IMG_1268%204.jpg">
 * bitte zuerst prüfen, ob das Netzkabel auf beiden Seiten (Kaltgerätedose/Steckdose) eingesteckt und der Hauptschalter an der rechten Seite eingeschaltet ist
 [Bild einfügen]()
