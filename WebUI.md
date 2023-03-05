@@ -1,0 +1,1 @@
+Im folgenden wird die WebUI des Makerbase MKS 32 beschrieben
