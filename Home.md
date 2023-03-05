@@ -13,3 +13,7 @@
 * PC & Monitor einschalten und warten, bis das Betriebssystem geladen ist.
 * Doppelklick auf das LightBURN Logo startet die LightBurn Software     <img width="50" src="https://user-images.githubusercontent.com/42463588/222962750-46821937-35c6-4d0f-9f57-600455c39d62.png">
 * Im Normalfall findet LightBurn den eingerichteten Laser Engraver unter **_Device: COM8 - MSK D32_** und sendet den `Homing Befehl` an das angeschlossene Gerät, das den Laserkopf an die definierte HOME Position **VORNE LINKS** fährt
+
+### Hilfsmittel
+[Marker Einschalten]()
+[Fokus einstellen]()
