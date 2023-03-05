@@ -4,7 +4,7 @@
 
 ### Einschaltreihenfolge
 #### Es ist darauf zu achten, dass der Laser Engraver immer nur bei geschlossenem Deckel eingeschaltet wird!<br><br>
-<img witdh="100" src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/pictures/IMG_1268%204.jpg">
+<img witdh="100" src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/pictures/IMG_1268%204.jpg"><br><br>
 * bitte zuerst prüfen, ob das Netzkabel auf beiden Seiten (Kaltgerätedose/Steckdose) eingesteckt und der Hauptschalter an der rechten Seite eingeschaltet ist
 [Bild einfügen]()
 * die Nutzung des Laser Engravers ist nur nach Einweisung und Freischaltung des Mitglieds möglich. Dazu bitte den roten RFID-Chip vor dem Lesegerät bewegen, bis die Aktivierung bestätigt wird. Bitte auf das Display achten, es könnte hilfreiche Hinweise liefern
