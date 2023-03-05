@@ -7,4 +7,5 @@ Damit wird der Dioden-Laser mit sehr geringer Leistung (0,1 mW) aktiviert, um We
 
 <img width="200" src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/pictures/IMG_1272%202.jpg"><br><br>
 
-Der Laser Marker schaltet sich automatisch nach ca. 5 Minuten aus und kann bei Bedarf reaktiviert werden.
+Der Laser Marker schaltet sich automatisch nach ca. 5 Minuten aus und kann bei Bedarf reaktiviert werden.<br>
+Nach schließen des Gehäusedeckels wird die Funktion deaktiviert.
