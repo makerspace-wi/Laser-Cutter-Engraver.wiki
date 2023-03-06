@@ -14,6 +14,7 @@
 * Doppelklick auf das [LightBURN](https://lightburnsoftware.com) Logo startet die LightBurn Software     <img width="50" src="https://user-images.githubusercontent.com/42463588/222962750-46821937-35c6-4d0f-9f57-600455c39d62.png">
 * Im Normalfall findet [LightBURN](https://lightburnsoftware.com) den eingerichteten Laser Engraver unter **_Device: COM8 - MSK D32_** und sendet den `Homing Befehl` an das angeschlossene Gerät, das den Laserkopf an die definierte HOME Position **VORNE LINKS** fährt
 * Gehäusedeckel öffnen - _**ACHTUNG! Unbedingt mit den Aluminiumschienen vor herunterklappen sichern**_ - und Werkstück einlegen
+* Zum lasern Gehäusedeckel wieder schliessen (vorher die Sicherungs-Aluminiumschienen entfernen) und darauf achten, dass der Deckel - besonders auf der rechten Seite gut geschlossen ist.
 
 ### Hilfsmittel
 [Marker Einschalten](../wiki/Marker-einschalten)
