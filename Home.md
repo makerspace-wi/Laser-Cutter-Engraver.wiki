@@ -20,4 +20,4 @@
 <br>
 [Fokus einstellen]()
 <br>
-[Hinweise zu Materialien]()
+[Hinweise zu Materialien](https://github.com/makerspace-wi/Laser-Cutter-Engraver/wiki/Material-Hinweise)
