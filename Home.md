@@ -18,6 +18,6 @@
 ### Hilfsmittel
 [Marker Einschalten]()
 <br>
-[Fokus einstellen](./wiki/Focus-einstellen)
+[Fokus einstellen](../wiki/Focus-einstellen)
 <br>
-[Hinweise zu Materialien](https://github.com/makerspace-wi/Laser-Cutter-Engraver/wiki/Material-Hinweise)
+[Hinweise zu Materialien](../wiki/Material-Hinweise)
