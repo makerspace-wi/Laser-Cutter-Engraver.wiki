@@ -19,3 +19,5 @@
 [Marker Einschalten]()
 <br>
 [Fokus einstellen]()
+<br>
+[Hinweise zu Materialien]()
