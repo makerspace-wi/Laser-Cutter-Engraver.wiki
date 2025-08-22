@@ -3,7 +3,7 @@
 <img src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/components/Steuerungsbox.jpg" width="500" />
 
 ## Komponenten
-* Arduino
+* MKS
 * CNC Shield V3.00
 * Schrittmotor-Treiber
 
