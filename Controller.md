@@ -1,12 +1,10 @@
 # Controller
 
-<img src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/components/Steuerungsbox.jpg" width="500" />
-
+<img src="https://github.com/makerspace-wi/Laser-Cutter-Engraver/blob/master/doc/pictures/Bildschirmfoto%202025-08-22%20um%2008.51.03.png" width="500" /><br>
 ## Komponenten
-* MKS
-* CNC Shield V3.00
-* Schrittmotor-Treiber
-
+* MKS DLC32 V2.1
+* 3 x Schrittmotor-Treiber Bigtreetech TMC2209 V1.2
+<br>
 ## Steckerbelegungen
 Typ der Steckverbindungen: Aviation GX16 Buchsen und Einbaustecker  
 
